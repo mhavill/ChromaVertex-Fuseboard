@@ -4,7 +4,7 @@
 (Type: G-code from Excellon)
 (Units: MM)
 
-(Created on Monday, 30 November 2026 at 15:13)
+(Created on Tuesday, 01 December 2026 at 07:47)
 
 (This preprocessor is the default preprocessor.)
 (It is made to work with MACH3 compatible motion controllers.)
@@ -26,7 +26,7 @@
 (Tool: 1 -> Offset Z: 0.0)
 
 (Z_MOVE: )
-(Tool: 1 -> Z_Move: 1.7)
+(Tool: 1 -> Z_Move: 2)
 
 (Z Start: None mm)
 (Z End: 15 mm)
@@ -37,31 +37,31 @@
 (X range:  114.3900 ...  136.8900  mm)
 (Y range:  -90.8500 ...  -89.1500  mm)
 
-(Spindle Speed: 10000 RPM)
+(Spindle Speed: 0 RPM)
 G21
 G90
 G94
 
 G01 F300.00
-G00 Z1.7000
+G00 Z2.0000
 
-M03 S10000
+M03
 G00 X115.2400 Y-90.0000
 G01 Z-1.7000
 G01 Z0
-G00 Z1.7000
+G00 Z2.0000
 G00 X122.0000 Y-90.0000
 G01 Z-1.7000
 G01 Z0
-G00 Z1.7000
+G00 Z2.0000
 G00 X129.2800 Y-90.0000
 G01 Z-1.7000
 G01 Z0
-G00 Z1.7000
+G00 Z2.0000
 G00 X136.0400 Y-90.0000
 G01 Z-1.7000
 G01 Z0
-G00 Z1.7000
+G00 Z2.0000
 M05
 G00 Z15.00
 
