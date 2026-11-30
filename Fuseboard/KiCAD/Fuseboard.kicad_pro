@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "gerber/",
+      "plot": "C:/Users/mick/Maker Projects/CNC/ChromaVertex-Fuseboard/Fuseboard/KiCAD/gerber/",
       "specctra_dsn": "",
       "vrml": ""
     },
