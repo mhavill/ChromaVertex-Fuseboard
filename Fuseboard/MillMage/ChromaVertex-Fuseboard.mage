@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MillMageProject AppVersion="0.9.00" DeviceName="FoxAlien Masuter 3S" WpBaseDevice="FoxAlien Masuter 3S" FormatVersion="1" MaterialHeight="0" MirrorX="False" MirrorY="False" AskForSendName="True" CurrentPage="0" Page0Name="Page 1">
+    <Thumbnail Source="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j9z8faKiopCVlYVZs2b1ew6LASgsLER5eTl27txpdQFbtmyBXq9HVVWVnUsnosGoqKhASUkJ3n33Xavjli1bhvLychQVFVk8bjEAY8aMgZeXFzQajdWTx8XFoaqqCpMmTbJx2UQ0FEJDQ1FVVYW4uDir4zw9PTFu3DiMHTvW4nGLAXB1dUVTUxM6Ojqsnry0tBRBQUGoq6uzcdlENBRqa2sRFBSE0tJSq+NaW1vR1tYGZ2dni8ctBmDq1KkICQnBqVOnrJ48JycHU6ZMgU6ns3HZRDQUAgMDERMTg+zsbKvjTp8+jZCQEMTExFge0FRRregzDir/7fDhw4pWq33s9T51dXWKVqtVrl692u8YIho+paWlipubm/LgwYN+x3h4eCjZ2dmPvV78xQGlufKe0u+3AC+++CLS09Oh0+lw//79R44VFBQgJCQEe/bswdNPP21/voho0KZPn45PPvkEQUFBFh/yvfzyy3j22WeRnp7e7zn63QcAAAcPHkROTg4iIyOxYcMG3Lp1CzU1NSgpKcGvv/6KqKiowV8FETnsrbfeQkpKCuLj45GQkICAgAA8+eSTyMnJQVNTEy5cuGB1/oBbgZcvX45Dhw6ho6MDN27cwKZNm1BfX8+bn+hvIiYmBvX19di4cSOuXbuG7u5uREdH4969ewgLC7M6V9VUUa3cPnUWM9evHqHlEtFo02ccRMSSeVBDAaAo6O3hvn4iKRQFgAKo2/9ogKG6Fr98tGe010REI0Qxm2FsaIRKUfi7vURS8T8EIRKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEowBIBKMASASjAEgEuzfNS3QeNyfKKUAAAAASUVORK5CYII="/>
+    <CNCProjectSetup>
+        <SafeZ Value="50"/>
+        <RetractZ Value="10"/>
+        <UseRetractZ Value="1"/>
+        <PocketLift Value="5"/>
+        <MaxDepth Value="8"/>
+        <StockWidth Value="400"/>
+        <StockHeight Value="400"/>
+        <ProjectOrigin Value="0"/>
+        <ProjUnits Value="1"/>
+        <Z_Zero Value="0"/>
+        <LastPreviewTexture Value="WoodBirchPeeled.jpg"/>
+        <SimQuality Value="1"/>
+    </CNCProjectSetup>
+    <VariableText>
+        <Start Value="0"/>
+        <End Value="999"/>
+        <Current Value="0"/>
+        <Increment Value="1"/>
+        <AutoAdvance Value="0"/>
+    </VariableText>
+    <UIPrefs>
+        <Optimize_ByLayer Value="0"/>
+        <Optimize_ByGroup Value="-1"/>
+        <Optimize_ByPriority Value="1"/>
+        <Optimize_WhichDirection Value="0"/>
+        <Optimize_InnerToOuter Value="1"/>
+        <Optimize_ByDirection Value="0"/>
+        <Optimize_ReduceTravel Value="1"/>
+        <Optimize_HideBacklash Value="0"/>
+        <Optimize_ReduceDirChanges Value="0"/>
+        <Optimize_ChooseCorners Value="0"/>
+        <Optimize_AllowReverse Value="1"/>
+        <Optimize_RemoveOverlaps Value="0"/>
+        <Optimize_OptimalEntryPoint Value="0"/>
+        <Optimize_OverlapDist Value="0.025"/>
+    </UIPrefs>
+    <Layer>
+        <index Value="0"/>
+        <color r="0" g="0" b="0"/>
+        <name Value="C00"/>
+        <hide Value="0"/>
+        <fade Value="0"/>
+        <type Value="1"/>
+    </Layer>
+    <Layer>
+        <index Value="18"/>
+        <color r="187" g="119" b="132"/>
+        <name Value="C18"/>
+        <hide Value="0"/>
+        <fade Value="0"/>
+        <type Value="1"/>
+    </Layer>
+    <Shape Type="Rect" OpIndex="0" LayerIndex="18" W="149.99998" H="100.00002" Cr="0">
+        <XForm>-1 0 0 -1 200 200</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="1" LayerIndex="0" Rx="2.9999986" Ry="3.0000036">
+        <XForm>-1 0 0 -1 269 245</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="2" LayerIndex="0" Rx="2.9999986" Ry="3.0000036">
+        <XForm>-1 0 0 1 269 155</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="3" LayerIndex="0" Rx="2.9999986" Ry="3.0000036">
+        <XForm>1 0 0 1 131 155</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="4" LayerIndex="0" Rx="2.9999986" Ry="3.0000036">
+        <XForm>1 0 0 -1 131 245</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="5" LayerIndex="0" Rx="0.5" Ry="0.5">
+        <XForm>1 0 0 1 189.60001 200</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="6" LayerIndex="0" Rx="0.5" Ry="0.5">
+        <XForm>1 0 0 1 196.36 200</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="7" LayerIndex="0" Rx="0.5" Ry="0.5">
+        <XForm>1 0 0 1 203.64 200</XForm>
+    </Shape>
+    <Shape Type="Ellipse" OpIndex="8" LayerIndex="0" Rx="0.5" Ry="0.5">
+        <XForm>1 0 0 1 210.39999 200</XForm>
+    </Shape>
+    <Shape Type="Path" OpIndex="9" LayerIndex="0" VertID="0" PrimID="0">
+        <XForm>1 0 0 1 74.5 293.25</XForm>
+        <VertList>V112.3126 -87.359802c0x1c1x1V112.4571 -87.427101c0x1c1x1V112.5834 -87.5028c0x1c1x1V112.7016 -87.5905c0x1c1x1V112.8107 -87.689301c0x1c1x1V112.9095 -87.798401c0x1c1x1V113.0038 -87.927002c0x1c1x1V113.0784 -88.053902c0x1c1x1V113.1624 -88.249199c0x1c1x1V122.0061 -88.249298c0x1c1x1V122.1716 -88.257698c0x1c1x1V122.3416 -88.282898c0x1c1x1V122.5082 -88.3246c0x1c1x1V122.7107 -88.401497c0x1c1x1V122.8434 -88.415703c0x1c1x1V122.9435 -88.439796c0x1c1x1V123.1001 -88.5037c0x1c1x1V123.1989 -88.563004c0x1c1x1V123.3291 -88.670898c0x1c1x1V123.4441 -88.811096c0x1c1x1V123.4963 -88.899902c0x1c1x1V123.5602 -89.056503c0x1c1x1V123.5843 -89.156601c0x1c1x1V123.5985 -89.289299c0x1c1x1V123.6754 -89.491798c0x1c1x1V123.7144 -89.6465c0x1c1x1V123.7432 -89.840599c0x1c1x1V123.7508 -90c0x1c1x1V123.7423 -90.1716c0x1c1x1V123.7171 -90.341599c0x1c1x1V123.6786 -90.496399c0x1c1x1V123.5985 -90.710701c0x1c1x1V123.5843 -90.843399c0x1c1x1V123.5602 -90.943497c0x1c1x1V123.4908 -91.111c0x1c1x1V123.39 -91.261803c0x1c1x1V123.2618 -91.389999c0x1c1x1V123.1217 -91.484703c0x1c1x1V123.029 -91.529602c0x1c1x1V122.9317 -91.5634c0x1c1x1V122.8434 -91.584297c0x1c1x1V122.7107 -91.598503c0x1c1x1V122.4964 -91.678596c0x1c1x1V122.3416 -91.717102c0x1c1x1V122.1716 -91.742302c0x1c1x1V122 -91.750801c0x1c1x1V113.1624 -91.750801c0x1c1x1V113.0729 -91.9571c0x1c1x1V112.9972 -92.083397c0x1c1x1V112.9171 -92.191902c0x1c1x1V112.8018 -92.319099c0x1c1x1V112.7016 -92.4095c0x1c1x1V112.5934 -92.490097c0x1c1x1V112.4461 -92.5784c0x1c1x1V112.324 -92.635803c0x1c1x1V112.1854 -92.685402c0x1c1x1V112.0305 -92.723297c0x1c1x1V111.897 -92.742798c0x1c1x1V111.7623 -92.749702c0x1c1x1V104.25 -92.75c0x1c1x1V104.103 -92.742798c0x1c1x1V103.9454 -92.718498c0x1c1x1V103.8146 -92.685402c0x1c1x1V103.6874 -92.640198c0x1c1x1V103.5429 -92.572899c0x1c1x1V103.4166 -92.4972c0x1c1x1V103.2891 -92.401497c0x1c1x1V103.1893 -92.310699c0x1c1x1V103.0985 -92.210899c0x1c1x1V103.0028 -92.083397c0x1c1x1V102.9216 -91.946098c0x1c1x1V102.8598 -91.812599c0x1c1x1V102.8146 -91.685402c0x1c1x1V102.7815 -91.554604c0x1c1x1V102.7572 -91.397003c0x1c1x1V102.7503 -91.262299c0x1c1x1V102.75 -88.75c0x1c1x1V102.7587 -88.590797c0x1c1x1V102.7815 -88.445396c0x1c1x1V102.8146 -88.314598c0x1c1x1V102.8598 -88.187401c0x1c1x1V102.9271 -88.0429c0x1c1x1V103.0028 -87.916603c0x1c1x1V103.0985 -87.789101c0x1c1x1V103.1893 -87.689301c0x1c1x1V103.2891 -87.598503c0x1c1x1V103.4166 -87.5028c0x1c1x1V103.5539 -87.4216c0x1c1x1V103.6874 -87.359802c0x1c1x1V103.8146 -87.314598c0x1c1x1V103.9454 -87.281502c0x1c1x1V104.103 -87.257202c0x1c1x1V104.25 -87.25c0x1c1x1V111.7561 -87.250099c0x1c1x1V111.897 -87.257202c0x1c1x1V112.0426 -87.278801c0x1c1x1V112.1854 -87.314598c0x1c1x1V112.3126 -87.359802c0x1c1x1V112.1971 -93.818398c0x1c1x1V112.324 -93.864197c0x1c1x1V112.4461 -93.9216c0x1c1x1V112.573 -93.996201c0x1c1x1V112.7016 -94.0905c0x1c1x1V112.8107 -94.189301c0x1c1x1V112.9095 -94.298401c0x1c1x1V113.0038 -94.427002c0x1c1x1V113.0784 -94.553902c0x1c1x1V113.1624 -94.749199c0x1c1x1V137.8376 -94.749199c0x1c1x1V137.9216 -94.553902c0x1c1x1V138.00281 -94.416603c0x1c1x1V138.0905 -94.298401c0x1c1x1V138.18089 -94.198196c0x1c1x1V138.2984 -94.0905c0x1c1x1V138.4166 -94.0028c0x1c1x1V138.5322 -93.933197c0x1c1x1V138.67599 -93.864197c0x1c1x1V138.8264 -93.811302c0x1c1x1V138.9574 -93.778801c0x1c1x1V139.103 -93.757202c0x1c1x1V139.25 -93.75c0x1c1x1V146.75 -93.75c0x1c1x1V146.897 -93.757202c0x1c1x1V147.0426 -93.778801c0x1c1x1V147.1736 -93.811302c0x1c1x1V147.32401 -93.864197c0x1c1x1V147.4678 -93.933197c0x1c1x1V147.5834 -94.0028c0x1c1x1V147.7016 -94.0905c0x1c1x1V147.81911 -94.198196c0x1c1x1V147.9095 -94.298401c0x1c1x1V147.99719 -94.416603c0x1c1x1V148.07291 -94.5429c0x1c1x1V148.1308 -94.664803c0x1c1x1V148.18539 -94.814598c0x1c1x1V148.2233 -94.969498c0x1c1x1V148.2428 -95.102997c0x1c1x1V148.24989 -95.243896c0x1c1x1V148.25 -97.75c0x1c1x1V148.2428 -97.897003c0x1c1x1V148.22121 -98.042603c0x1c1x1V148.18539 -98.185402c0x1c1x1V148.1358 -98.323997c0x1c1x1V148.07291 -98.4571c0x1c1x1V147.99719 -98.583397c0x1c1x1V147.9095 -98.701599c0x1c1x1V147.8107 -98.810699c0x1c1x1V147.71091 -98.901497c0x1c1x1V147.5834 -98.9972c0x1c1x1V147.4678 -99.066803c0x1c1x1V147.31261 -99.140198c0x1c1x1V147.18539 -99.185402c0x1c1x1V147.0426 -99.221199c0x1c1x1V146.897 -99.242798c0x1c1x1V146.75 -99.25c0x1c1x1V139.25 -99.25c0x1c1x1V139.103 -99.242798c0x1c1x1V138.9574 -99.221199c0x1c1x1V138.8264 -99.188698c0x1c1x1V138.67599 -99.135803c0x1c1x1V138.5322 -99.066803c0x1c1x1V138.4166 -98.9972c0x1c1x1V138.2984 -98.9095c0x1c1x1V138.18089 -98.801804c0x1c1x1V138.0905 -98.701599c0x1c1x1V138.00281 -98.583397c0x1c1x1V137.9216 -98.446098c0x1c1x1V137.8376 -98.250801c0x1c1x1V113.1624 -98.250801c0x1c1x1V113.0729 -98.4571c0x1c1x1V112.9972 -98.583397c0x1c1x1V112.9171 -98.691902c0x1c1x1V112.8018 -98.819099c0x1c1x1V112.7016 -98.9095c0x1c1x1V112.5934 -98.990097c0x1c1x1V112.4461 -99.0784c0x1c1x1V112.324 -99.135803c0x1c1x1V112.1854 -99.185402c0x1c1x1V112.0305 -99.223297c0x1c1x1V111.897 -99.242798c0x1c1x1V111.75 -99.25c0x1c1x1V104.25 -99.25c0x1c1x1V104.103 -99.242798c0x1c1x1V103.9454 -99.218498c0x1c1x1V103.8146 -99.185402c0x1c1x1V103.6874 -99.140198c0x1c1x1V103.5429 -99.072899c0x1c1x1V103.4166 -98.9972c0x1c1x1V103.2891 -98.901497c0x1c1x1V103.1893 -98.810699c0x1c1x1V103.0985 -98.710899c0x1c1x1V103.0028 -98.583397c0x1c1x1V102.9216 -98.446098c0x1c1x1V102.8598 -98.312599c0x1c1x1V102.8146 -98.185402c0x1c1x1V102.7815 -98.054604c0x1c1x1V102.7572 -97.897003c0x1c1x1V102.7503 -97.762299c0x1c1x1V102.75 -95.25c0x1c1x1V102.7587 -95.090797c0x1c1x1V102.7815 -94.945396c0x1c1x1V102.8146 -94.814598c0x1c1x1V102.8598 -94.687401c0x1c1x1V102.9271 -94.5429c0x1c1x1V103.0028 -94.416603c0x1c1x1V103.0985 -94.289101c0x1c1x1V103.1893 -94.189301c0x1c1x1V103.2891 -94.098503c0x1c1x1V103.4166 -94.0028c0x1c1x1V103.5539 -93.9216c0x1c1x1V103.6874 -93.859802c0x1c1x1V103.8146 -93.814598c0x1c1x1V103.9454 -93.781502c0x1c1x1V104.103 -93.757202c0x1c1x1V104.25 -93.75c0x1c1x1V111.75 -93.75c0x1c1x1V111.897 -93.757202c0x1c1x1V112.0305 -93.776703c0x1c1x1V112.1971 -93.818398c0x1c1x1V129.12061 -91.743202c0x1c1x1V128.9265 -91.714401c0x1c1x1V128.7718 -91.6754c0x1c1x1V128.5988 -91.612503c0x1c1x1V128.4547 -91.543999c0x1c1x1V128.3073 -91.455704c0x1c1x1V128.1693 -91.353302c0x1c1x1V128.0336 -91.229103c0x1c1x1V127.9267 -91.110703c0x1c1x1V127.8243 -90.972702c0x1c1x1V127.736 -90.825302c0x1c1x1V127.6625 -90.669998c0x1c1x1V127.6046 -90.508202c0x1c1x1V127.5629 -90.341599c0x1c1x1V127.5377 -90.1716c0x1c1x1V127.5296 -90.012299c0x1c1x1V127.5377 -89.8284c0x1c1x1V127.5608 -89.670502c0x1c1x1V127.6085 -89.480103c0x1c1x1V127.6625 -89.330002c0x1c1x1V127.736 -89.174698c0x1c1x1V127.8243 -89.027298c0x1c1x1V127.9267 -88.889297c0x1c1x1V128.04201 -88.762001c0x1c1x1V128.1693 -88.646698c0x1c1x1V128.3073 -88.544296c0x1c1x1V128.444 -88.461998c0x1c1x1V128.61 -88.3825c0x1c1x1V128.7601 -88.328499c0x1c1x1V128.9505 -88.2808c0x1c1x1V129.1084 -88.257698c0x1c1x1V129.28 -88.249199c0x1c1x1V137.8376 -88.249199c0x1c1x1V137.9216 -88.053902c0x1c1x1V138.00281 -87.916603c0x1c1x1V138.0905 -87.798401c0x1c1x1V138.18089 -87.698196c0x1c1x1V138.2984 -87.5905c0x1c1x1V138.4166 -87.5028c0x1c1x1V138.5322 -87.433197c0x1c1x1V138.67599 -87.364197c0x1c1x1V138.8264 -87.311302c0x1c1x1V138.9574 -87.278801c0x1c1x1V139.103 -87.257202c0x1c1x1V139.25 -87.25c0x1c1x1V146.75 -87.25c0x1c1x1V146.897 -87.257202c0x1c1x1V147.0305 -87.276703c0x1c1x1V147.1971 -87.318398c0x1c1x1V147.32401 -87.364197c0x1c1x1V147.45711 -87.427101c0x1c1x1V147.5834 -87.5028c0x1c1x1V147.7016 -87.5905c0x1c1x1V147.8107 -87.689301c0x1c1x1V147.9095 -87.798401c0x1c1x1V147.99719 -87.916603c0x1c1x1V148.0668 -88.032204c0x1c1x1V148.1402 -88.187401c0x1c1x1V148.18539 -88.314598c0x1c1x1V148.2233 -88.469498c0x1c1x1V148.2428 -88.602997c0x1c1x1V148.25 -88.75c0x1c1x1V148.25 -91.25c0x1c1x1V148.2413 -91.409203c0x1c1x1V148.22121 -91.542603c0x1c1x1V148.18539 -91.685402c0x1c1x1V148.1308 -91.835197c0x1c1x1V148.07291 -91.9571c0x1c1x1V147.99719 -92.083397c0x1c1x1V147.9015 -92.210899c0x1c1x1V147.8107 -92.310699c0x1c1x1V147.71091 -92.401497c0x1c1x1V147.573 -92.503799c0x1c1x1V147.45711 -92.572899c0x1c1x1V147.33521 -92.630798c0x1c1x1V147.18539 -92.685402c0x1c1x1V147.0305 -92.723297c0x1c1x1V146.897 -92.742798c0x1c1x1V146.75 -92.75c0x1c1x1V139.25 -92.75c0x1c1x1V139.103 -92.742798c0x1c1x1V138.9574 -92.721199c0x1c1x1V138.8264 -92.688698c0x1c1x1V138.67599 -92.635803c0x1c1x1V138.5322 -92.566803c0x1c1x1V138.4166 -92.4972c0x1c1x1V138.2984 -92.4095c0x1c1x1V138.18089 -92.301804c0x1c1x1V138.0905 -92.201599c0x1c1x1V138.00281 -92.083397c0x1c1x1V137.9216 -91.946098c0x1c1x1V137.8376 -91.750801c0x1c1x1V129.28 -91.750801c0x1c1x1V129.12061 -91.743202c0x1c1x1</VertList>
+        <PrimList>L0 1L1 2L2 3L3 4L4 5L5 6L6 7L7 8L8 9L9 10L10 11L11 12L12 13L13 14L14 15L15 16L16 17L17 18L18 19L19 20L20 21L21 22L22 23L23 24L24 25L25 26L26 27L27 28L28 29L29 30L30 31L31 32L32 33L33 34L34 35L35 36L36 37L37 38L38 39L39 40L40 41L41 42L42 43L43 44L44 45L45 46L46 47L47 48L48 49L49 50L50 51L51 52L52 53L53 54L54 55L55 56L56 57L57 58L58 59L59 60L60 61L61 62L62 63L63 64L64 65L65 66L66 67L67 68L68 69L69 70L70 71L71 72L72 73L73 74L74 75L75 76L76 77L77 78L78 79L79 80L80 81L81 82L82 83L83 84L84 85L85 86L86 87L87 88L88 89L89 90L90 91L91 92L92 93L93 94L94 95L95 96L96 97L98 99L99 100L100 101L101 102L102 103L103 104L104 105L105 106L106 107L107 108L108 109L109 110L110 111L111 112L112 113L113 114L114 115L115 116L116 117L117 118L118 119L119 120L120 121L121 122L122 123L123 124L124 125L125 126L126 127L127 128L128 129L129 130L130 131L131 132L132 133L133 134L134 135L135 136L136 137L137 138L138 139L139 140L140 141L141 142L142 143L143 144L144 145L145 146L146 147L147 148L148 149L149 150L150 151L151 152L152 153L153 154L154 155L155 156L156 157L157 158L158 159L159 160L160 161L161 162L162 163L163 164L164 165L165 166L166 167L167 168L168 169L169 170L170 171L171 172L172 173L173 174L174 175L175 176L176 177L177 178L178 179L179 180L180 181L181 182L182 183L183 184L184 185L185 186L186 187L187 188L188 189L189 190L190 191L191 192L192 193L193 194L194 195L195 196L196 197L197 198L198 199L199 200L200 201L201 202L202 203L203 204L204 205L205 206L206 207L207 208L208 209L209 210L210 211L211 212L212 213L213 214L214 215L215 216L216 217L217 218L219 220L220 221L221 222L222 223L223 224L224 225L225 226L226 227L227 228L228 229L229 230L230 231L231 232L232 233L233 234L234 235L235 236L236 237L237 238L238 239L239 240L240 241L241 242L242 243L243 244L244 245L245 246L246 247L247 248L248 249L249 250L250 251L251 252L252 253L253 254L254 255L255 256L256 257L257 258L258 259L259 260L260 261L261 262L262 263L263 264L264 265L265 266L266 267L267 268L268 269L269 270L270 271L271 272L272 273L273 274L274 275L275 276L276 277L277 278L278 279L279 280L280 281L281 282L282 283L283 284L284 285L285 286L286 287L287 288L288 289L289 290L290 291L291 292L292 293L293 294L294 295L295 296L296 297L297 298L298 299L299 300L300 301L301 302L302 303L303 304L304 305L305 306L306 307L307 308L308 309L309 310L310 311L311 312</PrimList>
+    </Shape>
+    <Operation type="Pocket" Shapes="1 2 3 4">
+        <ToolDef>
+            <name Value="1/8&quot; 2 Flute Endmill"/>
+            <type Value="End Mill"/>
+            <vendor Value=""/>
+            <index Value="0"/>
+            <diameter Value="3.1749999523162842"/>
+            <length Value="11.9999761581420898"/>
+            <fluteCount Value="2"/>
+            <feedRate Value="25.0020656585693359"/>
+            <plungeRate Value="9.9991331100463867"/>
+            <rampRate Value="19.9982662200927734"/>
+            <rampAngle Value="22.5000000000000000"/>
+            <spindleSpeed Value="18000.0000000000000000"/>
+            <includedAngle Value="0.0000000000000000"/>
+            <radius Value="0.0000000000000000"/>
+            <tipLength Value="0.0000000000000000"/>
+            <tipDiameter Value="0.0000000000000000"/>
+            <passDepth Value="1.1430000066757202"/>
+            <stepOver Value="1.2699999809265137"/>
+            <metricTool Value="0"/>
+            <category Value="Baltic Birch"/>
+            <toolspecurl Value=""/>
+            <notes Value=""/>
+            <guid Value="{260e7d7f-65da-4ee6-ab02-611fb8c22904}"/>
+        </ToolDef>
+        <coolant Value="0"/>
+        <cutEntryType Value="0"/>
+        <feedRate Value="25"/>
+        <finalDepth Value="7"/>
+        <halfCircle Value="0"/>
+        <name Value="alignment holes pocket"/>
+        <paintColor r="255" g="255" b="255"/>
+        <passDepth Value="1.14"/>
+        <plungeRate Value="9.99833"/>
+        <rampRate Value="20"/>
+        <spindleSpeed Value="18000"/>
+        <stepOver Value="1.27"/>
+        <vacuum Value="0"/>
+    </Operation>
+    <Operation type="Profile">
+        <Tabs>
+            <TabType Value="FullRetract"/>
+        </Tabs>
+        <ToolDef>
+            <name Value="0.5mm 1 Flute Endmill"/>
+            <type Value="End Mill"/>
+            <vendor Value=""/>
+            <index Value="1"/>
+            <diameter Value="0.5000000000000000"/>
+            <length Value="4.0000000000000000"/>
+            <fluteCount Value="1"/>
+            <feedRate Value="1.6666666269302368"/>
+            <plungeRate Value="1.6666666269302368"/>
+            <rampRate Value="0.3333333432674408"/>
+            <rampAngle Value="22.5000000000000000"/>
+            <spindleSpeed Value="10000.0000000000000000"/>
+            <includedAngle Value="0.0000000000000000"/>
+            <radius Value="0.0000000000000000"/>
+            <tipLength Value="0.0000000000000000"/>
+            <tipDiameter Value="0.0000000000000000"/>
+            <passDepth Value="0.0500000007450581"/>
+            <stepOver Value="0.2000000029802322"/>
+            <metricTool Value="1"/>
+            <category Value="Baltic Birch"/>
+            <toolspecurl Value=""/>
+            <notes Value=""/>
+            <guid Value="{d2adafb5-aae7-4c8c-9519-3be09e9b7782}"/>
+        </ToolDef>
+        <autoUseLayer Value="1"/>
+        <coolant Value="0"/>
+        <cutEntryType Value="0"/>
+        <doOutput Value="0"/>
+        <feedRate Value="1.66667"/>
+        <finalDepth Value="0.15"/>
+        <halfCircle Value="0"/>
+        <name Value="Bottom isolation"/>
+        <paintColor r="255" g="255" b="255"/>
+        <passDepth Value="0.05"/>
+        <plungeRate Value="1.66667"/>
+        <rampRate Value="0.333333"/>
+        <spindleSpeed Value="10000"/>
+        <vacuum Value="0"/>
+        <whichSide Value="0"/>
+    </Operation>
+    <Operation type="Profile">
+        <Tabs>
+            <TabType Value="FullRetract"/>
+        </Tabs>
+        <ToolDef>
+            <name Value="0.5mm 1 Flute Endmill"/>
+            <type Value="End Mill"/>
+            <vendor Value=""/>
+            <index Value="1"/>
+            <diameter Value="0.5000000000000000"/>
+            <length Value="4.0000000000000000"/>
+            <fluteCount Value="1"/>
+            <feedRate Value="1.6666666269302368"/>
+            <plungeRate Value="1.6666666269302368"/>
+            <rampRate Value="0.3333333432674408"/>
+            <rampAngle Value="22.5000000000000000"/>
+            <spindleSpeed Value="10000.0000000000000000"/>
+            <includedAngle Value="0.0000000000000000"/>
+            <radius Value="0.0000000000000000"/>
+            <tipLength Value="0.0000000000000000"/>
+            <tipDiameter Value="0.0000000000000000"/>
+            <passDepth Value="0.0500000007450581"/>
+            <stepOver Value="0.2000000029802322"/>
+            <metricTool Value="1"/>
+            <category Value="Baltic Birch"/>
+            <toolspecurl Value=""/>
+            <notes Value=""/>
+            <guid Value="{d2adafb5-aae7-4c8c-9519-3be09e9b7782}"/>
+        </ToolDef>
+        <autoUseLayer Value="2"/>
+        <coolant Value="0"/>
+        <cutEntryType Value="0"/>
+        <doOutput Value="0"/>
+        <feedRate Value="1.66667"/>
+        <finalDepth Value="0.15"/>
+        <halfCircle Value="0"/>
+        <name Value="front isolation"/>
+        <paintColor r="255" g="255" b="255"/>
+        <passDepth Value="0.05"/>
+        <plungeRate Value="1.66667"/>
+        <rampRate Value="0.333333"/>
+        <spindleSpeed Value="10000"/>
+        <vacuum Value="0"/>
+        <whichSide Value="0"/>
+    </Operation>
+    <Operation type="Drill">
+        <ToolDef>
+            <name Value="1mm drill"/>
+            <type Value="Drill"/>
+            <vendor Value=""/>
+            <index Value="0"/>
+            <diameter Value="1.0000000000000000"/>
+            <length Value="12.0000000000000000"/>
+            <fluteCount Value="2"/>
+            <feedRate Value="10.0000000000000000"/>
+            <plungeRate Value="2.0000000000000000"/>
+            <rampRate Value="2.0000000000000000"/>
+            <rampAngle Value="22.5000000000000000"/>
+            <spindleSpeed Value="1000.0000000000000000"/>
+            <includedAngle Value="118.0000000000000000"/>
+            <radius Value="0.0000000000000000"/>
+            <tipLength Value="0.0000000000000000"/>
+            <tipDiameter Value="0.0000000000000000"/>
+            <passDepth Value="1.0000000000000000"/>
+            <stepOver Value="0.4000000059604645"/>
+            <metricTool Value="1"/>
+            <category Value="Baltic Birch"/>
+            <toolspecurl Value=""/>
+            <notes Value=""/>
+            <guid Value="{ff350470-b9d7-4d66-b431-1fd6e31a8cb2}"/>
+        </ToolDef>
+        <autoUseLayer Value="10"/>
+        <coolant Value="0"/>
+        <doOutput Value="0"/>
+        <finalDepth Value="2"/>
+        <name Value="Drill from front"/>
+        <paintColor r="255" g="255" b="255"/>
+        <passDepth Value="1"/>
+        <plungeRate Value="2"/>
+        <spindleSpeed Value="1000"/>
+        <vacuum Value="0"/>
+    </Operation>
+    <Operation type="Profile">
+        <Tabs>
+            <Thickness Value="1"/>
+            <TabType Value="PartialRetract"/>
+        </Tabs>
+        <ToolDef>
+            <name Value="1/8th End Mill"/>
+            <type Value="End Mill"/>
+            <vendor Value=""/>
+            <index Value="0"/>
+            <diameter Value="3.1700000762939453"/>
+            <length Value="12.0000000000000000"/>
+            <fluteCount Value="2"/>
+            <feedRate Value="10.0000000000000000"/>
+            <plungeRate Value="2.0000000000000000"/>
+            <rampRate Value="2.0000000000000000"/>
+            <rampAngle Value="22.5000000000000000"/>
+            <spindleSpeed Value="0.0000000000000000"/>
+            <includedAngle Value="0.0000000000000000"/>
+            <radius Value="0.0000000000000000"/>
+            <tipLength Value="0.0000000000000000"/>
+            <tipDiameter Value="0.0000000000000000"/>
+            <passDepth Value="1.0000000000000000"/>
+            <stepOver Value="1.2680000066757202"/>
+            <metricTool Value="1"/>
+            <category Value="Baltic Birch"/>
+            <toolspecurl Value=""/>
+            <notes Value=""/>
+            <guid Value="{53a73143-9792-4b1c-8138-d819c57176e5}"/>
+        </ToolDef>
+        <autoUseLayer Value="3"/>
+        <coolant Value="0"/>
+        <doOutput Value="0"/>
+        <feedRate Value="10"/>
+        <finalDepth Value="2"/>
+        <halfCircle Value="0"/>
+        <name Value="cut out"/>
+        <paintColor r="255" g="255" b="255"/>
+        <passDepth Value="0.5"/>
+        <plungeRate Value="2"/>
+        <rampRate Value="2"/>
+        <spindleSpeed Value="1000"/>
+        <vacuum Value="0"/>
+        <whichSide Value="0"/>
+    </Operation>
+    <Notes ShowOnLoad="0" Notes=""/>
+</MillMageProject>
