@@ -762,7 +762,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f7647db-9e8b-444d-a89f-973be6c3dd53")
+			(uuid "0f7647db-9e8b-444d-a89f-973be6c3dd54")
 		)
 		(instances
 			(project "Fuseboard"
@@ -961,7 +961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Eaton_1A5601-01_Inline_P20.80x6.76mm_D1.70mm_Horizontal"
+		(property "Footprint" "Fuse:Fuseholder_Littelfuse_445_030_series_5x20mm"
 			(at 76.2 52.578 90)
 			(hide yes)
 			(show_name no)
@@ -1077,7 +1077,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f7647db-9e8b-444d-a89f-973be6c3dd53")
+			(uuid "0f7647db-9e8b-444d-a89f-973be6c3dd55")
 		)
 		(instances
 			(project "Fuseboard"
@@ -1156,7 +1156,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f7647db-9e8b-444d-a89f-973be6c3dd53")
+			(uuid "0f7647db-9e8b-444d-a89f-973be6c3dd56")
 		)
 		(instances
 			(project "Fuseboard"
